@@ -11,4 +11,4 @@ Reach me on:
 * Email: [jarihaas@gmail.com](mailto:jarihaas@gmail.com)
 
 ## Research
-- [[Commentary on Euclid's Elements (WIP)]](https://philpapers.org/rec/JARCOT-3): An exegetical and philosophical analysis on Euclid's Elements.
+- [Commentary on Euclid's Elements (WIP)](https://philpapers.org/rec/JARCOT-3): An exegetical and philosophical analysis on Euclid's Elements.
