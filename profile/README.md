@@ -1,9 +1,8 @@
 # Haas
 Hi! I’m João H. Jari, a mechanical engineering student at UFSM working on robotics and philosophy. Reach me on:
 - Email: [jarihaas@gmail.com](mailto:jarihaas@gmail.com)
-- Twitter: [@hssjari](https://twitter.com/hssjari)
 - Bluesky: [@jarihaas.bsky.social](https://bsky.app/profile/jarihaas.bsky.social)
-- Instagram: [@hssjari](https://instagram.com/jarihaas)
+- Instagram: [@jarihaas](https://instagram.com/jarihaas)
 - Academia: [jarihaas](https://ufsm.academia.edu/jarihaas)
 
 I speak Portuguese, English and Classical Greek (Attic and Koine).
