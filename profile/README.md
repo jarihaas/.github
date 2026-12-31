@@ -14,7 +14,7 @@ I speak Portuguese, English and Classical Greek (Attic and Koine).
 - [Aurora V](https://www.academia.edu/172403255/AURORA_V_UMA_LINGUAGEM_DE_MANIPULA%C3%87%C3%83O_DE_EQUA%C3%87%C3%95ES_EM_TEMPO_REAL): a runtime for real-time equation manipulation (in Portuguese)
 
 ## Robotics:
-- [De Essentiae Machinerum](https://github.com/jarihaas/De-Essentiae-Machinerum): why robotics needs mathematics, as a book (in Portuguese, WIP)
+- [turing.nxt](https://github.com/jarihaas/turing.nxt): A Lego Mindstorms implementation of a Turing Machine.
 - [OCaml-Robot](https://github.com/jarihaas/OCaml-Robot): a 2D arm simulation that talks to Arduino
 
 ## Learning:
